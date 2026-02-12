@@ -1,0 +1,2760 @@
+{
+  "version": 1,
+  "exportId": "amxieui4",
+  "exportedAt": "2026-02-12T05:36:20.128Z",
+  "resources": [
+    {
+      "schemaVersion": 1,
+      "aliases": [],
+      "banner": {
+        "enabled": false,
+        "url": "",
+        "yPosition": 50
+      },
+      "createdBy": "clrmbc9nx7dnu0839ltt2ai40",
+      "documents": [
+        {
+          "id": "uho0oawm",
+          "pos": "S",
+          "createdAt": "2025-09-16T04:46:58.406Z",
+          "updatedAt": "2025-09-16T04:46:58.406Z",
+          "locatorId": "document:uho0oawm",
+          "name": "Main",
+          "type": "time",
+          "isHidden": false,
+          "isFirst": true,
+          "calendarId": "r2kdecwe",
+          "transforms": [],
+          "sources": [],
+          "presentation": {
+            "documentType": "time"
+          },
+          "content": {
+            "lanes": [
+              {
+                "id": "yy36y2pch",
+                "name": "Ethalonian History",
+                "pos": "Q!$Vc",
+                "size": "lg",
+                "style": {
+                  "color": "#F59E0B",
+                  "opacity": 0.25
+                }
+              }
+            ],
+            "events": [
+              {
+                "id": "dk1t605d",
+                "laneId": "yy36y2pch",
+                "type": "event",
+                "layer": 0,
+                "pos": "a0",
+                "detail": 2,
+                "start": -1684800000,
+                "end": -842400000,
+                "name": "The Dawn of Civilization",
+                "uri": "lk://resources/wfu79qgc",
+                "iconGlyph": "calendar-lines",
+                "color": "#0079CC",
+                "imageUrl": "",
+                "imageFit": "cover",
+                "opacity": 0.5,
+                "isSynced": true,
+                "data": {}
+              },
+              {
+                "id": "do1zrkkq",
+                "laneId": "yy36y2pch",
+                "type": "event",
+                "layer": 0,
+                "pos": "a0",
+                "detail": 2,
+                "start": -842400000,
+                "end": -561600000,
+                "name": "The Rise of the Four Cities",
+                "uri": "l6sc6q8i",
+                "iconGlyph": "calendar-lines",
+                "color": "#F59E0B",
+                "imageUrl": "",
+                "imageFit": "cover",
+                "opacity": 0.5,
+                "isSynced": true,
+                "data": {}
+              },
+              {
+                "id": "u1l1oowy",
+                "laneId": "yy36y2pch",
+                "type": "event",
+                "layer": 0,
+                "pos": "Zy",
+                "detail": 2,
+                "start": -561600000,
+                "end": -449280000,
+                "name": "Early Alliances and Conflicts (1000–800 B.S.)",
+                "uri": "eiy0oe5u",
+                "iconGlyph": "calendar-lines",
+                "color": "rgba(250, 250, 250, 1)",
+                "imageUrl": "",
+                "imageFit": "cover",
+                "opacity": 0.5,
+                "isSynced": true,
+                "data": {}
+              },
+              {
+                "id": "c3uvkjfe",
+                "laneId": "yy36y2pch",
+                "type": "event",
+                "layer": 0,
+                "pos": "Zx",
+                "detail": 2,
+                "start": -449280000,
+                "end": -280800000,
+                "name": "The Formation of the First Empire (800–500 B.S.)",
+                "uri": "sbhncb82",
+                "iconGlyph": "calendar-lines",
+                "color": "rgba(250, 250, 250, 1)",
+                "imageUrl": "",
+                "imageFit": "cover",
+                "opacity": 0.5,
+                "isSynced": true,
+                "data": {}
+              },
+              {
+                "id": "c9x7kc66",
+                "laneId": "yy36y2pch",
+                "type": "event",
+                "layer": 0,
+                "pos": "Zw",
+                "detail": 2,
+                "start": -280800000,
+                "end": -168480000,
+                "name": "The Golden Age of the Thyressian Empire (500–300 B.S.)",
+                "uri": "prxtq680",
+                "iconGlyph": "calendar-lines",
+                "color": "rgba(250, 250, 250, 1)",
+                "imageUrl": "",
+                "imageFit": "cover",
+                "opacity": 0.5,
+                "isSynced": true,
+                "data": {}
+              },
+              {
+                "id": "c4cubh1v",
+                "laneId": "yy36y2pch",
+                "type": "event",
+                "layer": 0,
+                "pos": "Zv",
+                "detail": 2,
+                "start": -168480000,
+                "end": -112320000,
+                "name": "The Decline Begins (300–200 B.S.)",
+                "uri": "ntwlp78o",
+                "iconGlyph": "calendar-lines",
+                "color": "rgba(250, 250, 250, 1)",
+                "imageUrl": "",
+                "imageFit": "cover",
+                "opacity": 0.5,
+                "isSynced": true,
+                "data": {}
+              },
+              {
+                "id": "hq22p85t",
+                "laneId": "yy36y2pch",
+                "type": "event",
+                "layer": 0,
+                "pos": "Zu",
+                "detail": 2,
+                "start": -112320000,
+                "end": -28080000,
+                "name": "The Fall of the Thyressian Empire (200–50 B.S.)",
+                "uri": "sls50thc",
+                "iconGlyph": "calendar-lines",
+                "color": "rgba(250, 250, 250, 1)",
+                "imageUrl": "",
+                "imageFit": "cover",
+                "opacity": 0.5,
+                "isSynced": true,
+                "data": {}
+              },
+              {
+                "id": "gi73c24b",
+                "laneId": "yy36y2pch",
+                "type": "event",
+                "layer": 0,
+                "pos": "Zt",
+                "detail": 2,
+                "start": -28080000,
+                "end": 55598400,
+                "name": "The Rise of the City-States (50 B.S.–100 A.S.)",
+                "uri": "qsus7pez",
+                "iconGlyph": "calendar-lines",
+                "color": "rgba(250, 250, 250, 1)",
+                "imageUrl": "",
+                "imageFit": "cover",
+                "opacity": 0.5,
+                "isSynced": true,
+                "data": {}
+              },
+              {
+                "id": "d7jkqrhe",
+                "laneId": "yy36y2pch",
+                "type": "event",
+                "layer": 0,
+                "pos": "Zs",
+                "detail": 2,
+                "start": 55598400,
+                "end": 167918400,
+                "name": "The Second Secession (100–300 A.S.)",
+                "uri": "cvuwkpmk",
+                "iconGlyph": "calendar-lines",
+                "color": "rgba(250, 250, 250, 1)",
+                "imageUrl": "",
+                "imageFit": "cover",
+                "opacity": 0.5,
+                "isSynced": true,
+                "data": {}
+              },
+              {
+                "id": "ax23z5ls",
+                "laneId": "yy36y2pch",
+                "type": "event",
+                "layer": 0,
+                "pos": "Zr",
+                "detail": 2,
+                "start": 167918400,
+                "end": 280238400,
+                "name": "The Age of Reconstruction (300–500 A.S.)",
+                "uri": "rll7g7in",
+                "iconGlyph": "calendar-lines",
+                "color": "rgba(250, 250, 250, 1)",
+                "imageUrl": "",
+                "imageFit": "cover",
+                "opacity": 0.5,
+                "isSynced": true,
+                "data": {}
+              },
+              {
+                "id": "sirdbqkf",
+                "laneId": "yy36y2pch",
+                "type": "event",
+                "layer": 0,
+                "pos": "Zq",
+                "detail": 2,
+                "start": 280238400,
+                "end": 336398400,
+                "name": "The Rise of the Merchant Guilds (500–600 A.S.)",
+                "uri": "r8b3351p",
+                "iconGlyph": "calendar-lines",
+                "color": "rgba(250, 250, 250, 1)",
+                "imageUrl": "",
+                "imageFit": "cover",
+                "opacity": 0.5,
+                "isSynced": true,
+                "data": {}
+              },
+              {
+                "id": "ggeqqbgi",
+                "laneId": "yy36y2pch",
+                "type": "event",
+                "pos": "a1",
+                "detail": 1,
+                "start": 336398400,
+                "end": 392558400,
+                "name": "The Merchant Wars (600–700 A.S.)",
+                "uri": "g2tiu8y4",
+                "iconGlyph": "calendar-lines",
+                "color": "#0079CC",
+                "imageUrl": "",
+                "imageFit": "cover",
+                "opacity": 0.5,
+                "isSynced": true,
+                "data": {}
+              },
+              {
+                "id": "iwgfjda7",
+                "laneId": "yy36y2pch",
+                "type": "event",
+                "pos": "a2",
+                "detail": 1,
+                "start": 392558400,
+                "end": 476798400,
+                "name": "The Age of Centralization (700–850 A.S.)",
+                "uri": "yv34356i",
+                "iconGlyph": "calendar-lines",
+                "color": "#0079CC",
+                "imageUrl": "",
+                "imageFit": "cover",
+                "opacity": 0.5,
+                "isSynced": true,
+                "data": {}
+              },
+              {
+                "id": "cjkqatju",
+                "laneId": "yy36y2pch",
+                "type": "event",
+                "pos": "a3",
+                "detail": 1,
+                "start": 476798400,
+                "end": 504878400,
+                "name": "The Great Plague (850–900 A.S.)",
+                "uri": "u64o9w9o",
+                "iconGlyph": "calendar-lines",
+                "color": "#0079CC",
+                "imageUrl": "",
+                "imageFit": "cover",
+                "opacity": 0.5,
+                "isSynced": true,
+                "data": {}
+              },
+              {
+                "id": "usnhedjp",
+                "laneId": "yy36y2pch",
+                "type": "event",
+                "pos": "a4",
+                "detail": 1,
+                "start": 504878400,
+                "end": 532958400,
+                "name": "The Rebirth of Thyressa (900–950 A.S.)",
+                "uri": "jyr2o0x4",
+                "iconGlyph": "calendar-lines",
+                "color": "#0079CC",
+                "imageUrl": "",
+                "imageFit": "cover",
+                "opacity": 0.5,
+                "isSynced": true,
+                "data": {}
+              },
+              {
+                "id": "vmkb7ipt",
+                "laneId": "yy36y2pch",
+                "type": "event",
+                "pos": "a5",
+                "detail": 1,
+                "start": 532958400,
+                "name": "The Treaty of Phaedros (950 A.S.)",
+                "uri": "a88msyd3",
+                "iconGlyph": "feather-pointed",
+                "color": "#0079CC",
+                "imageUrl": "",
+                "imageFit": "cover",
+                "opacity": 0.5,
+                "isSynced": false,
+                "data": {}
+              },
+              {
+                "id": "xcw09w4n",
+                "laneId": "yy36y2pch",
+                "type": "event",
+                "pos": "a6",
+                "detail": 1,
+                "start": 532958400,
+                "end": 617198400,
+                "name": "The Golden Alliance (950–1100 A.S.)",
+                "uri": "dxbogc5l",
+                "iconGlyph": "calendar-lines",
+                "color": "#0079CC",
+                "imageUrl": "",
+                "imageFit": "cover",
+                "opacity": 0.5,
+                "isSynced": true,
+                "data": {}
+              },
+              {
+                "id": "wvrjukhc",
+                "laneId": "yy36y2pch",
+                "type": "event",
+                "pos": "a7",
+                "detail": 1,
+                "start": 617198400,
+                "end": 628430400,
+                "name": "The War of the Two Princes (1100–1120 A.S.)",
+                "uri": "dsonlrnl",
+                "iconGlyph": "calendar-lines",
+                "color": "#0079CC",
+                "imageUrl": "",
+                "imageFit": "cover",
+                "opacity": 0.5,
+                "isSynced": true,
+                "data": {}
+              },
+              {
+                "id": "j5gpfa8v",
+                "laneId": "yy36y2pch",
+                "type": "event",
+                "pos": "a9",
+                "detail": 1,
+                "start": 645278400,
+                "end": 673358400,
+                "name": "A New Era Dawns (1150–1200 A.S.)",
+                "uri": "rvk79xx0",
+                "iconGlyph": "calendar-lines",
+                "color": "#0079CC",
+                "imageUrl": "",
+                "imageFit": "cover",
+                "opacity": 0.5,
+                "isSynced": true,
+                "data": {}
+              },
+              {
+                "id": "bze3fwr8",
+                "laneId": "yy36y2pch",
+                "type": "event",
+                "pos": "aB",
+                "detail": 1,
+                "start": 701438400,
+                "end": 729518400,
+                "name": "The Rise of the Demon Warlords (1250–1300 A.S.)",
+                "uri": "h4jyyhxx",
+                "iconGlyph": "calendar-lines",
+                "color": "#0079CC",
+                "imageUrl": "",
+                "imageFit": "cover",
+                "opacity": 0.5,
+                "isSynced": true,
+                "data": {}
+              },
+              {
+                "id": "an7edtqe",
+                "laneId": "yy36y2pch",
+                "type": "event",
+                "pos": "aC",
+                "detail": 1,
+                "start": 729518400,
+                "end": 757598400,
+                "name": "The Formation of the Luminari (1300–1350 A.S.)",
+                "uri": "pzoqwu4n",
+                "iconGlyph": "calendar-lines",
+                "color": "#0079CC",
+                "imageUrl": "",
+                "imageFit": "cover",
+                "opacity": 0.5,
+                "isSynced": true,
+                "data": {}
+              },
+              {
+                "id": "gtvfm81n",
+                "laneId": "yy36y2pch",
+                "type": "event",
+                "pos": "aD",
+                "detail": 1,
+                "start": 757598400,
+                "end": 785678400,
+                "name": "The War of the Lamps (1350–1400 A.S.)",
+                "uri": "bv7ai4hh",
+                "iconGlyph": "calendar-lines",
+                "color": "#0079CC",
+                "imageUrl": "",
+                "imageFit": "cover",
+                "opacity": 0.5,
+                "isSynced": true,
+                "data": {}
+              },
+              {
+                "id": "xrnzj0jh",
+                "laneId": "yy36y2pch",
+                "type": "event",
+                "pos": "aE",
+                "detail": 1,
+                "start": 785678400,
+                "end": 813758400,
+                "name": "The Demon Invasion (1400–1450 A.S.)",
+                "uri": "gpbbif6k",
+                "iconGlyph": "calendar-lines",
+                "color": "#0079CC",
+                "imageUrl": "",
+                "imageFit": "cover",
+                "opacity": 0.5,
+                "isSynced": true,
+                "data": {}
+              },
+              {
+                "id": "imbza6z6",
+                "laneId": "yy36y2pch",
+                "type": "event",
+                "pos": "a8",
+                "detail": 1,
+                "start": 628430400,
+                "end": 645278400,
+                "name": "The Aftermath of War (1120–1150 A.S.)",
+                "uri": "udad72hc",
+                "iconGlyph": "calendar-lines",
+                "color": "#0079CC",
+                "imageUrl": "",
+                "imageFit": "cover",
+                "opacity": 0.5,
+                "isSynced": true,
+                "data": {}
+              },
+              {
+                "id": "m10luk5k",
+                "laneId": "yy36y2pch",
+                "type": "event",
+                "pos": "aA",
+                "detail": 1,
+                "start": 673358400,
+                "end": 701438400,
+                "name": "The Darkening of Ethalon (1200–1250 A.S.)",
+                "uri": "ugs4wyf7",
+                "iconGlyph": "calendar-lines",
+                "color": "#0079CC",
+                "imageUrl": "",
+                "imageFit": "cover",
+                "opacity": 0.5,
+                "isSynced": true,
+                "data": {}
+              }
+            ]
+          }
+        }
+      ],
+      "iconColor": "#FFFFFF",
+      "iconGlyph": "books",
+      "iconShape": "pin-icon",
+      "id": "cnxejcja",
+      "isHidden": false,
+      "isLocked": false,
+      "name": "A Treatise on History",
+      "parentId": "cm1sqvrav03p32v5rqd890jq7",
+      "pos": "I",
+      "properties": [],
+      "showPropertyBar": false,
+      "tags": []
+    },
+    {
+      "schemaVersion": 1,
+      "aliases": [],
+      "banner": {
+        "enabled": false,
+        "url": "",
+        "yPosition": 50
+      },
+      "createdBy": "clrmbc9nx7dnu0839ltt2ai40",
+      "documents": [
+        {
+          "id": "khk4dnvf",
+          "pos": "P",
+          "createdAt": "2025-09-16T05:37:50.150Z",
+          "updatedAt": "2025-09-16T05:37:50.150Z",
+          "locatorId": "document:khk4dnvf",
+          "name": "Main",
+          "type": "page",
+          "isHidden": false,
+          "isFirst": true,
+          "transforms": [],
+          "sources": [],
+          "presentation": {
+            "documentType": "page"
+          },
+          "content": {
+            "type": "doc",
+            "content": [
+              {
+                "type": "paragraph",
+                "content": [
+                  {
+                    "type": "text",
+                    "text": "As the region of Ethalon slowly recovered from the devastation of the Great Plague, the leaders of the major city-states recognized the need for cooperation to prevent further conflicts. In 950 A.S., representatives from Thyressa, Karynos, Lothiris, and Phaedros met in the city of Phaedros to negotiate a lasting peace. The result was the Treaty of Phaedros, an agreement that established formal boundaries between the city-states and laid the foundation for a new era of cooperation."
+                  }
+                ]
+              },
+              {
+                "type": "paragraph",
+                "content": [
+                  {
+                    "type": "text",
+                    "text": "The treaty created the Council of the Four Cities, a governing body composed of representatives from each of the major city-states. The council’s primary role was to mediate disputes and oversee trade relations between the cities. For the first time in centuries, the city-states of Ethalon were united in a common cause, though each retained its independence."
+                  }
+                ]
+              },
+              {
+                "type": "paragraph",
+                "content": [
+                  {
+                    "type": "text",
+                    "text": "The Treaty of Phaedros also established a mutual defense pact, ensuring that if one city-state was attacked, the others would come to its aid. This agreement effectively ended the cycle of warfare that had plagued the region for centuries, bringing a sense of stability that had not been seen since the height of the Thyressian Empire."
+                  }
+                ]
+              },
+              {
+                "type": "paragraph",
+                "content": [
+                  {
+                    "type": "text",
+                    "text": "Though the treaty was not without its challenges—particularly in balancing the competing interests of the city-states—it marked the beginning of a new era of peace and prosperity for Ethalon. The region’s economy began to recover, and trade flourished once again. For the first time in generations, the people of Ethalon could look to the future with hope."
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ],
+      "iconColor": "#FFFFFF",
+      "iconGlyph": "calendar-lines",
+      "iconShape": "pin-icon",
+      "id": "a88msyd3",
+      "isHidden": false,
+      "isLocked": false,
+      "name": "The Treaty of Phaedros (950 A.S.)",
+      "parentId": "cnxejcja",
+      "pos": "|",
+      "properties": [],
+      "showPropertyBar": false,
+      "tags": []
+    },
+    {
+      "schemaVersion": 1,
+      "aliases": [],
+      "banner": {
+        "enabled": false,
+        "url": "",
+        "yPosition": 50
+      },
+      "createdBy": "clrmbc9nx7dnu0839ltt2ai40",
+      "documents": [
+        {
+          "id": "fko0h8ws",
+          "pos": "P",
+          "createdAt": "2025-09-16T05:41:34.223Z",
+          "updatedAt": "2025-09-16T05:41:34.223Z",
+          "locatorId": "document:fko0h8ws",
+          "name": "Main",
+          "type": "page",
+          "isHidden": false,
+          "isFirst": true,
+          "transforms": [],
+          "sources": [],
+          "presentation": {
+            "documentType": "page"
+          },
+          "content": {
+            "type": "doc",
+            "content": [
+              {
+                "type": "paragraph",
+                "content": [
+                  {
+                    "type": "text",
+                    "text": "As the influence of the Luminari grew, so too did the resentment of the Demon Overlords, who saw the Lamp Lighters as a direct threat to their power. The War of the Lamps began in 1350 A.S., when the Demon Overlord Xharathos the Cruel declared war on the Luminari, vowing to extinguish every lamp that lit the roads of Ethalon."
+                  }
+                ]
+              },
+              {
+                "type": "paragraph",
+                "content": [
+                  {
+                    "type": "text",
+                    "text": "Xharathos and his monstrous legions launched a coordinated campaign to destroy the magical lamps that the Luminari had worked so hard to restore. Entire caravans were ambushed, their lamps shattered, and the protective magic that had kept the roads safe for centuries was diminished. Without the lamps, the monsters could roam freely, and the roads once again became dangerous to travel."
+                  }
+                ]
+              },
+              {
+                "type": "paragraph",
+                "content": [
+                  {
+                    "type": "text",
+                    "text": "In response, the Luminari launched a series of counterattacks against Xharathos’s strongholds, determined to defend the lamps at all costs. Kieros, the High Commander of the Luminari, led a daring assault on the ruined city of Thyressa, where Xharathos had made his lair. Though the Luminari managed to reclaim parts of the city and re-light the lamps along the ancient roads, Xharathos proved to be a formidable enemy, evading capture and continuing to strike at the Luminari from the shadows."
+                  }
+                ]
+              },
+              {
+                "type": "paragraph",
+                "content": [
+                  {
+                    "type": "text",
+                    "text": "Meanwhile, the other Demon Overlords took advantage of the chaos. Malrith the Deceiveronce again infiltrated the city of Phaedros, this time using his powers of manipulation to turn key members of the city’s ruling council against the Luminari. His goal was to weaken their support within the cities, making it easier for his monstrous forces to attack without resistance."
+                  }
+                ]
+              },
+              {
+                "type": "paragraph",
+                "content": [
+                  {
+                    "type": "text",
+                    "text": "The War of the Lamps lasted for fifty years, with both sides suffering heavy losses. In the end, the Luminari were able to reclaim Thyressa, as well as most of the roads, but the war left Ethalon scarred. Many of the city-states were weakened by the conflict, and the Luminari themselves had been reduced in numbers. Yet, despite the challenges, the Luminari remained resolute in their mission to protect the people of Ethalon from the monsters that lurked in the darkness."
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ],
+      "iconColor": "#FFFFFF",
+      "iconGlyph": "calendar-lines",
+      "iconShape": "pin-icon",
+      "id": "bv7ai4hh",
+      "isHidden": false,
+      "isLocked": false,
+      "name": "The War of the Lamps (1350–1400 A.S.)",
+      "parentId": "cnxejcja",
+      "pos": "}}z",
+      "properties": [],
+      "showPropertyBar": false,
+      "tags": []
+    },
+    {
+      "schemaVersion": 1,
+      "aliases": [],
+      "banner": {
+        "enabled": false,
+        "url": "",
+        "yPosition": 50
+      },
+      "createdBy": "clrmbc9nx7dnu0839ltt2ai40",
+      "documents": [
+        {
+          "id": "qwcdju2u",
+          "pos": "Q",
+          "createdAt": "2025-09-16T05:26:53.601Z",
+          "updatedAt": "2025-09-16T05:26:53.601Z",
+          "locatorId": "document:qwcdju2u",
+          "name": "Main",
+          "type": "page",
+          "isHidden": false,
+          "isFirst": true,
+          "transforms": [],
+          "sources": [],
+          "presentation": {
+            "documentType": "page"
+          },
+          "content": {
+            "type": "doc",
+            "content": [
+              {
+                "type": "paragraph",
+                "content": [
+                  {
+                    "type": "text",
+                    "text": "The period following the fall of the Thyressian Empire was marked by constant warfare and shifting alliances. By 100 A.S., the city-states of Ethalon had solidified their independence, but the region remained fragmented. The collapse of the empire had left a power vacuum, and the city-states began to vie for control over the trade routes, resources, and territories that had once been part of the empire."
+                  }
+                ]
+              },
+              {
+                "type": "paragraph",
+                "content": [
+                  {
+                    "type": "text",
+                    "text": "This period, known as the Second Secession, was characterized by frequent conflicts between the city-states, as each sought to expand its influence. The League of Free Cities, composed of Karynos, Lothiris, and Phaedros, became the dominant force in the region. The League was formed out of mutual necessity: Karynos provided naval power, Lothiris contributed wealth and trade connections, and Phaedros supplied food."
+                  }
+                ]
+              },
+              {
+                "type": "paragraph",
+                "content": [
+                  {
+                    "type": "text",
+                    "text": "However, the League was not without its rivals. The coastal kingdom of Nassira, long a thorn in the side of the empire, had emerged as a powerful kingdom in its own right. Under the rule of King Baran IV, Nassira established its own trade networks, challenging the dominance of Lothiris and Karynos. Baran’s ambitions extended beyond trade; he sought to reunite the region under his rule, declaring himself the true heir to the Thyressian Empire."
+                  }
+                ]
+              },
+              {
+                "type": "paragraph",
+                "content": [
+                  {
+                    "type": "text",
+                    "text": "As tensions between Nassira and the League grew, the city-states of Ethalon were drawn into a series of wars that lasted for nearly two centuries. Known as the Wars of Secession, these conflicts drained the region’s resources and left many cities in ruins. Though no single power emerged victorious, the wars would reshape the political landscape of Ethalon for generations to come."
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ],
+      "iconColor": "#FFFFFF",
+      "iconGlyph": "calendar-lines",
+      "iconShape": "pin-icon",
+      "id": "cvuwkpmk",
+      "isHidden": false,
+      "isLocked": false,
+      "name": "The Second Secession (100–300 A.S.)",
+      "parentId": "cnxejcja",
+      "pos": "i",
+      "properties": [],
+      "showPropertyBar": false,
+      "tags": []
+    },
+    {
+      "schemaVersion": 1,
+      "aliases": [],
+      "banner": {
+        "enabled": false,
+        "url": "",
+        "yPosition": 50
+      },
+      "createdBy": "clrmbc9nx7dnu0839ltt2ai40",
+      "documents": [
+        {
+          "id": "xesqhbpw",
+          "pos": "R",
+          "createdAt": "2025-09-16T05:38:56.501Z",
+          "updatedAt": "2025-09-16T05:38:56.501Z",
+          "locatorId": "document:xesqhbpw",
+          "name": "Main",
+          "type": "page",
+          "isHidden": false,
+          "isFirst": true,
+          "transforms": [],
+          "sources": [],
+          "presentation": {
+            "documentType": "page"
+          },
+          "content": {
+            "type": "doc",
+            "content": [
+              {
+                "type": "paragraph",
+                "content": [
+                  {
+                    "type": "text",
+                    "text": "The peace and prosperity of the Golden Alliance came to a violent end in 1100 A.S., when a succession crisis in Thyressa sparked the War of the Two Princes. Emperor Aurelius IV of Thyressa died without naming an heir, leaving two rival claimants—his sons, Prince Helion and Prince Calithon—to fight for the throne. The resulting conflict not only plunged Thyressa into chaos but also threatened to unravel the Golden Alliance."
+                  }
+                ]
+              },
+              {
+                "type": "paragraph",
+                "content": [
+                  {
+                    "type": "text",
+                    "text": "Both princes sought the support of the other city-states, offering promises of trade concessions and military alliances in exchange for aid. Karynos sided with Prince Helion, believing that his claim to the throne would ensure continued naval dominance. Lothiris, however, backed Prince Calithon, hoping to gain control over key trade routes in exchange for their support."
+                  }
+                ]
+              },
+              {
+                "type": "paragraph",
+                "content": [
+                  {
+                    "type": "text",
+                    "text": "The war raged for two decades, with the armies of Thyressa fighting both each other and the mercenary forces hired by the other city-states. The conflict devastated the region, with cities being besieged and trade routes disrupted. The once-powerful Council of the Four Cities was powerless to stop the violence, as each city-state prioritized its own interests over the alliance."
+                  }
+                ]
+              },
+              {
+                "type": "paragraph",
+                "content": [
+                  {
+                    "type": "text",
+                    "text": "By 1120 A.S., the war had reached a stalemate, with neither prince able to secure a decisive victory. The city-states, exhausted from years of conflict, began to negotiate a peace settlement. The resulting Treaty of Thyressa ended the war but left the city in ruins, and the once-great empire was reduced to a shadow of its former self."
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ],
+      "iconColor": "#FFFFFF",
+      "iconGlyph": "calendar-lines",
+      "iconShape": "pin-icon",
+      "id": "dsonlrnl",
+      "isHidden": false,
+      "isLocked": false,
+      "name": "The War of the Two Princes (1100–1120 A.S.)",
+      "parentId": "cnxejcja",
+      "pos": "}y",
+      "properties": [],
+      "showPropertyBar": false,
+      "tags": []
+    },
+    {
+      "schemaVersion": 1,
+      "aliases": [],
+      "banner": {
+        "enabled": false,
+        "url": "",
+        "yPosition": 50
+      },
+      "createdBy": "clrmbc9nx7dnu0839ltt2ai40",
+      "documents": [
+        {
+          "id": "syraaxxi",
+          "pos": "R",
+          "createdAt": "2025-09-16T05:38:21.215Z",
+          "updatedAt": "2025-09-16T05:38:21.215Z",
+          "locatorId": "document:syraaxxi",
+          "name": "Main",
+          "type": "page",
+          "isHidden": false,
+          "isFirst": true,
+          "transforms": [],
+          "sources": [],
+          "presentation": {
+            "documentType": "page"
+          },
+          "content": {
+            "type": "doc",
+            "content": [
+              {
+                "type": "paragraph",
+                "content": [
+                  {
+                    "type": "text",
+                    "text": "Following the success of the Treaty of Phaedros, the city-states entered a period of unprecedented cooperation known as the Golden Alliance. The Council of the Four Cities, established by the treaty, became a powerful governing body, overseeing trade, diplomacy, and mutual defense. The city-states, while maintaining their independence, worked together to rebuild their economies and ensure the region’s continued prosperity."
+                  }
+                ]
+              },
+              {
+                "type": "paragraph",
+                "content": [
+                  {
+                    "type": "text",
+                    "text": "During this period, the region’s infrastructure was greatly improved. Roads, bridges, and aqueducts were rebuilt, and new ports were constructed to accommodate the growing trade networks. Karynos and Lothiris led the charge in naval innovation, building faster and more durable ships that could travel farther than ever before. This allowed the city-states to expand their trade routes, reaching distant lands in the south and east."
+                  }
+                ]
+              },
+              {
+                "type": "paragraph",
+                "content": [
+                  {
+                    "type": "text",
+                    "text": "The Golden Alliance was not just about trade and economics, however. The cities also worked together to promote culture and learning. The Academy of Thyressa became the region’s premier center of education, attracting scholars from across the known world. Lothiris became known for its thriving arts scene, with playwrights, poets, and musicians producing works that would be celebrated for centuries."
+                  }
+                ]
+              },
+              {
+                "type": "paragraph",
+                "content": [
+                  {
+                    "type": "text",
+                    "text": "Despite the prosperity of the Golden Alliance, there were still tensions beneath the surface. The city-states, particularly Thyressa and Karynos, continued to vie for dominance within the alliance. However, the mutual benefits of cooperation kept these rivalries in check, allowing the alliance to endure for over a century."
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ],
+      "iconColor": "#FFFFFF",
+      "iconGlyph": "calendar-lines",
+      "iconShape": "pin-icon",
+      "id": "dxbogc5l",
+      "isHidden": false,
+      "isLocked": false,
+      "name": "The Golden Alliance (950–1100 A.S.)",
+      "parentId": "cnxejcja",
+      "pos": "}",
+      "properties": [],
+      "showPropertyBar": false,
+      "tags": []
+    },
+    {
+      "schemaVersion": 1,
+      "aliases": [],
+      "banner": {
+        "enabled": false,
+        "url": "",
+        "yPosition": 50
+      },
+      "createdBy": "clrmbc9nx7dnu0839ltt2ai40",
+      "documents": [
+        {
+          "id": "nenksx15",
+          "pos": "O",
+          "createdAt": "2025-09-16T05:20:07.387Z",
+          "updatedAt": "2025-09-16T05:20:07.387Z",
+          "locatorId": "document:nenksx15",
+          "name": "Main",
+          "type": "page",
+          "isHidden": false,
+          "isFirst": true,
+          "transforms": [],
+          "sources": [],
+          "presentation": {
+            "documentType": "page"
+          },
+          "content": {
+            "type": "doc",
+            "content": [
+              {
+                "type": "paragraph",
+                "content": [
+                  {
+                    "type": "text",
+                    "text": "As the four cities continued to grow, so did the need for alliances and defense. By 1000 B.S., the region was divided into various spheres of influence, with each city vying for control over trade routes, resources, and territory. The cities of Thyressa and Lothiris often found themselves at odds, as both sought dominance over the lucrative sea routes that connected them to distant lands. The fertile plains of Phaedros became a battleground, with various cities trying to gain control over its abundant food supply."
+                  }
+                ]
+              },
+              {
+                "type": "paragraph",
+                "content": [
+                  {
+                    "type": "text",
+                    "text": "It was during this period that the first formal alliances began to form. Karynos and Velathra cemented their alliance through a series of marriages between their ruling families, ensuring that the two cities would remain united against any external threats. In contrast, the rivalry between Lothiris and Thyressa grew more intense, with skirmishes breaking out along their borders as each city sought to expand its influence."
+                  }
+                ]
+              },
+              {
+                "type": "paragraph",
+                "content": [
+                  {
+                    "type": "text",
+                    "text": "Despite these conflicts, there were also periods of peace and cooperation. The Endrov Accord, signed in 900 B.S., established a brief era of trade cooperation between the four cities, allowing for the exchange of goods without fear of attack. This period saw great prosperity for all of the cities involved, as the flow of resources allowed each city to specialize further in its strengths—Thyressa in stonework, Lothiris in trade, Karynos in naval prowess, and Phaedros in agriculture."
+                  }
+                ]
+              },
+              {
+                "type": "paragraph",
+                "content": [
+                  {
+                    "type": "text",
+                    "text": "However, this peace was not to last. The rising wealth and power of the cities eventually led to further rivalries and conflicts, as each city sought to become the dominant power in the region. The fragile alliances of the previous centuries began to crumble, leading to a series of wars that would shape the future of the Ethalon region."
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ],
+      "iconColor": "#FFFFFF",
+      "iconGlyph": "calendar-lines",
+      "iconShape": "pin-icon",
+      "id": "eiy0oe5u",
+      "isHidden": false,
+      "isLocked": false,
+      "name": "Early Alliances and Conflicts (1000–800 B.S.)",
+      "parentId": "cnxejcja",
+      "pos": "Y",
+      "properties": [],
+      "showPropertyBar": false,
+      "tags": []
+    },
+    {
+      "schemaVersion": 1,
+      "aliases": [],
+      "banner": {
+        "enabled": false,
+        "url": "",
+        "yPosition": 50
+      },
+      "createdBy": "clrmbc9nx7dnu0839ltt2ai40",
+      "documents": [
+        {
+          "id": "xzv7mzhw",
+          "pos": "Q",
+          "createdAt": "2025-09-16T05:33:16.752Z",
+          "updatedAt": "2025-09-16T05:33:16.752Z",
+          "locatorId": "document:xzv7mzhw",
+          "name": "Main",
+          "type": "page",
+          "isHidden": false,
+          "isFirst": true,
+          "transforms": [],
+          "sources": [],
+          "presentation": {
+            "documentType": "page"
+          },
+          "content": {
+            "type": "doc",
+            "content": [
+              {
+                "type": "paragraph",
+                "content": [
+                  {
+                    "type": "text",
+                    "text": "The rise of the merchant guilds brought unprecedented wealth to the cities of Ethalon, but it also intensified the rivalries between them. By 600 A.S., the competition for control over trade routes and resources had reached a boiling point. The Merchant Wars, a series of conflicts between the city-states, broke out as Karynos, Lothiris, and Phaedros each sought to assert dominance over the region's trade networks. The wars were not fought by traditional armies but by private mercenary forces hired by the merchant guilds. This era saw the rise of powerful mercenary companies, whose loyalty could be bought by the highest bidder, turning battles into high-stakes commercial ventures."
+                  }
+                ]
+              },
+              {
+                "type": "paragraph",
+                "content": [
+                  {
+                    "type": "text",
+                    "text": "The First Merchant War broke out in 605 A.S., when Lothiris attempted to block Karynos from accessing the lucrative southern fur trading routes. In retaliation, Karynos launched a naval assault on Lothiris’s merchant fleet, sparking a series of skirmishes along the coast. Phaedros, caught in the middle, initially tried to remain neutral, but its strategic position as the region’s breadbasket soon made it a target. The Phaedrion Agricultural Guilds were forced to choose sides, eventually aligning with Karynos in exchange for protection."
+                  }
+                ]
+              },
+              {
+                "type": "paragraph",
+                "content": [
+                  {
+                    "type": "text",
+                    "text": "Over the next century, these wars ebbed and flowed, with no clear victor emerging. Cities were sacked, merchant fleets were burned, and alliances shifted as quickly as fortunes. The Velathrans, struggling to remain neutral, saw their kingdom’s influence wane as they became dependent on foreign trade to sustain their economy. The once-proud city of Velathra, known for its silver mines, became little more than a pawn in the larger cities' power struggles."
+                  }
+                ]
+              },
+              {
+                "type": "paragraph",
+                "content": [
+                  {
+                    "type": "text",
+                    "text": "While the wars caused widespread destruction, they also fueled economic innovation. New ship designs, advances in navigation, and the development of more efficient trading practices emerged from the chaos. By the end of the Second Merchant War in 690 A.S., the region was exhausted, and a fragile peace was established. This period of conflict set the stage for the eventual decline of the merchant guilds and the rise of more centralized governments in the following centuries."
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ],
+      "iconColor": "#FFFFFF",
+      "iconGlyph": "calendar-lines",
+      "iconShape": "pin-icon",
+      "id": "g2tiu8y4",
+      "isHidden": false,
+      "isLocked": false,
+      "name": "The Merchant Wars (600–700 A.S.)",
+      "parentId": "cnxejcja",
+      "pos": "q",
+      "properties": [],
+      "showPropertyBar": false,
+      "tags": []
+    },
+    {
+      "schemaVersion": 1,
+      "aliases": [],
+      "banner": {
+        "enabled": false,
+        "url": "",
+        "yPosition": 50
+      },
+      "createdBy": "clrmbc9nx7dnu0839ltt2ai40",
+      "documents": [
+        {
+          "id": "ve2vj6xm",
+          "pos": "Q",
+          "createdAt": "2025-09-16T05:41:55.765Z",
+          "updatedAt": "2025-09-16T05:41:55.765Z",
+          "locatorId": "document:ve2vj6xm",
+          "name": "Main",
+          "type": "page",
+          "isHidden": false,
+          "isFirst": true,
+          "transforms": [],
+          "sources": [],
+          "presentation": {
+            "documentType": "page"
+          },
+          "content": {
+            "type": "doc",
+            "content": [
+              {
+                "type": "paragraph",
+                "content": [
+                  {
+                    "type": "text",
+                    "text": "In the aftermath of the War of the Lamps, the Demon Overlords realized that their best chance for conquest lay not in scattered attacks, but in a full-scale invasion of the city-states. In 1400 A.S., the Demon Invasion began, led by a coalition of powerful Demon warlords, including Xharathos, Malrith, and Zadris. Their goal was simple: to annihilate the human cities of Ethalon and establish a new, blood-soaked dominion over the land."
+                  }
+                ]
+              },
+              {
+                "type": "paragraph",
+                "content": [
+                  {
+                    "type": "text",
+                    "text": "Conquest lay not in scattered attacks, but in a full-scale invasion of the city-states. In 1400 A.S., the Demon Invasion began, led by a coalition of powerful Demon warlords, including Xharathos, Malrith, and Zadris. Their goal was simple: to annihilate the human cities of Ethalon and establish a new, blood-soaked dominion over the land."
+                  }
+                ]
+              },
+              {
+                "type": "paragraph",
+                "content": [
+                  {
+                    "type": "text",
+                    "text": "The invasion began with a series of devastating attacks on the city of Phaedros, the region’s agricultural center. The monsters, driven by their insatiable hunger for blood, ravaged the countryside, burning crops and slaughtering the farmers who worked the land. The Phaedrion Council of Elders was powerless to stop the onslaught, and the city itself was soon under siege."
+                  }
+                ]
+              },
+              {
+                "type": "paragraph",
+                "content": [
+                  {
+                    "type": "text",
+                    "text": "As the Demons advanced, the Luminari sprang into action. Led by Kieros, the High Commander who had once fought in the War of the Lamps, the Luminari organized a defense of the city-states. They established outposts along the major roads, relit the magical lamps that had been destroyed, and launched daring raids against the Demonic forces."
+                  }
+                ]
+              },
+              {
+                "type": "paragraph",
+                "content": [
+                  {
+                    "type": "text",
+                    "text": "The Luminari’s efforts were bolstered by the fact that, for the first time in centuries, the city-states of Ethalon were united against a common enemy. Karynos, Lothiris, and Thyressa all contributed troops, supplies, and ships to the war effort. The Council of the Four Cities, long dormant, was revived to coordinate the defense, and the people of Ethalon rallied to protect their homeland."
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ],
+      "iconColor": "#FFFFFF",
+      "iconGlyph": "calendar-lines",
+      "iconShape": "pin-icon",
+      "id": "gpbbif6k",
+      "isHidden": false,
+      "isLocked": false,
+      "name": "The Demon Invasion (1400–1450 A.S.)",
+      "parentId": "cnxejcja",
+      "pos": "}}|",
+      "properties": [],
+      "showPropertyBar": false,
+      "tags": []
+    },
+    {
+      "schemaVersion": 1,
+      "aliases": [],
+      "banner": {
+        "enabled": false,
+        "url": "",
+        "yPosition": 50
+      },
+      "createdBy": "clrmbc9nx7dnu0839ltt2ai40",
+      "documents": [
+        {
+          "id": "lki27l26",
+          "pos": "R",
+          "createdAt": "2025-09-16T05:40:44.883Z",
+          "updatedAt": "2025-09-16T05:40:44.883Z",
+          "locatorId": "document:lki27l26",
+          "name": "Main",
+          "type": "page",
+          "isHidden": false,
+          "isFirst": true,
+          "transforms": [],
+          "sources": [],
+          "presentation": {
+            "documentType": "page"
+          },
+          "content": {
+            "type": "doc",
+            "content": [
+              {
+                "type": "paragraph",
+                "content": [
+                  {
+                    "type": "text",
+                    "text": "As the Demons began to exert their influence over the land, they organized the previously scattered monsters into powerful warbands. Each Demon Overlord claimed a territory, ruling over it with brutal authority. These warlords were not content with merely terrorizing the countryside; they sought to bring the city-states under their control, using both force and deception to achieve their goals."
+                  }
+                ]
+              },
+              {
+                "type": "paragraph",
+                "content": [
+                  {
+                    "type": "text",
+                    "text": "The most notorious of these Demon Overlords was Xharathos the Cruel, who established his domain in the ruins of the old imperial capital, Thyressa. Xharathos ruled with an iron fist, sending his monstrous legions to raid the roads and villages surrounding the city. Under his control, the monsters became more organized, launching coordinated attacks on trade caravans and isolated towns. Those who tried to flee found themselves caught in elaborate traps set by Xharathos and his minions, who reveled in the suffering they inflicted."
+                  }
+                ]
+              },
+              {
+                "type": "paragraph",
+                "content": [
+                  {
+                    "type": "text",
+                    "text": "Another Demon warlord, Malrith the Deceiver, took a different approach. Known for his cunning and silver tongue, Malrith infiltrated the city of Phaedros by posing as a wealthy merchant. Over time, he sowed discord and distrust among the city’s ruling families, manipulating them into turning against each other. When the city’s defenses were at their weakest, Malrith revealed his true form, leading an army of monsters to sack the city’s outskirts. Though Phaedros managed to repel the invasion, the damage had been done, and the city was left weakened and vulnerable."
+                  }
+                ]
+              },
+              {
+                "type": "paragraph",
+                "content": [
+                  {
+                    "type": "text",
+                    "text": "In Karynos, the Demons employed more direct methods. Zadris the Butcher, a massive demon with unmatched physical strength, waged open war on the city’s naval forces. He attacked ships and coastal outposts with terrifying speed, sinking entire fleets and leaving the shores of Karynos defenseless. The once-proud naval city was forced to turn inward, abandoning its naval dominance in favor of fortifying its land defenses."
+                  }
+                ]
+              },
+              {
+                "type": "paragraph",
+                "content": [
+                  {
+                    "type": "text",
+                    "text": "As the cities of Ethalon struggled to fend off these relentless attacks, the need for a coordinated defense became increasingly clear. It was during this time that a new organization began to rise—a group dedicated to protecting the roads, maintaining the light, and hunting down the monstrous invaders. They called themselves the Luminari—the \"Lamp Lighters.\""
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ],
+      "iconColor": "#FFFFFF",
+      "iconGlyph": "calendar-lines",
+      "iconShape": "pin-icon",
+      "id": "h4jyyhxx",
+      "isHidden": false,
+      "isLocked": false,
+      "name": "The Rise of the Demon Warlords (1250–1300 A.S.)",
+      "parentId": "cnxejcja",
+      "pos": "}}q",
+      "properties": [],
+      "showPropertyBar": false,
+      "tags": []
+    },
+    {
+      "schemaVersion": 1,
+      "aliases": [],
+      "banner": {
+        "enabled": false,
+        "url": "",
+        "yPosition": 50
+      },
+      "createdBy": "clrmbc9nx7dnu0839ltt2ai40",
+      "documents": [
+        {
+          "id": "xiq9dxrp",
+          "pos": "Q",
+          "createdAt": "2025-09-16T05:37:16.674Z",
+          "updatedAt": "2025-09-16T05:37:16.674Z",
+          "locatorId": "document:xiq9dxrp",
+          "name": "Main",
+          "type": "page",
+          "isHidden": false,
+          "isFirst": true,
+          "transforms": [],
+          "sources": [],
+          "presentation": {
+            "documentType": "page"
+          },
+          "content": {
+            "type": "doc",
+            "content": [
+              {
+                "type": "paragraph",
+                "content": [
+                  {
+                    "type": "text",
+                    "text": "Despite the devastation caused by the Great Plague, the city of Thyressa began to experience a rebirth in the early 900s A.S. After centuries of decline, Thyressa’s leaders seized the opportunity to restore their city to its former glory. Emperor Aurelius II, a distant descendant of the Thyressian imperial line, declared a new era of reconstruction, using the city’s rich history and cultural heritage to rally the people."
+                  }
+                ]
+              },
+              {
+                "type": "paragraph",
+                "content": [
+                  {
+                    "type": "text",
+                    "text": "Aurelius II’s vision was not simply to rebuild Thyressa but to restore the city to its rightful place as the cultural and spiritual heart of Ethalon. Under his leadership, the Great Temple of Aelion was restored, and the city’s libraries were reopened, attracting scholars and artists from across the region. Thyressa became a center of learning once again, with a new generation of philosophers, poets, and scientists emerging from its academies."
+                  }
+                ]
+              },
+              {
+                "type": "paragraph",
+                "content": [
+                  {
+                    "type": "text",
+                    "text": "The emperor also sought to strengthen Thyressa’s ties with the other city-states. He established trade agreements with Lothiris and Karynos, ensuring a steady flow of goods into the city. Phaedros, still the region’s agricultural powerhouse, supplied Thyressa with the grain and livestock needed to support its growing population."
+                  }
+                ]
+              },
+              {
+                "type": "paragraph",
+                "content": [
+                  {
+                    "type": "text",
+                    "text": "Though Thyressa had regained much of its former prestige, Aurelius II’s vision of a new Thyressian Empire was never fully realized. The other city-states, wary of Thyressa’s growing influence, resisted any attempts at political unification. Despite this, Thyressa remained a beacon of culture and learning throughout the Rebirth Era, its influence felt across Ethalon even as its political power remained limited."
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ],
+      "iconColor": "#FFFFFF",
+      "iconGlyph": "calendar-lines",
+      "iconShape": "pin-icon",
+      "id": "jyr2o0x4",
+      "isHidden": false,
+      "isLocked": false,
+      "name": "The Rebirth of Thyressa (900–950 A.S.)",
+      "parentId": "cnxejcja",
+      "pos": "{",
+      "properties": [],
+      "showPropertyBar": false,
+      "tags": []
+    },
+    {
+      "schemaVersion": 1,
+      "aliases": [],
+      "banner": {
+        "enabled": false,
+        "url": "",
+        "yPosition": 50
+      },
+      "createdBy": "clrmbc9nx7dnu0839ltt2ai40",
+      "documents": [
+        {
+          "id": "u8616eie",
+          "pos": "P",
+          "createdAt": "2025-09-16T05:16:04.283Z",
+          "updatedAt": "2025-09-16T05:16:04.283Z",
+          "locatorId": "document:u8616eie",
+          "name": "Main",
+          "type": "page",
+          "isHidden": false,
+          "isFirst": true,
+          "transforms": [],
+          "sources": [],
+          "presentation": {
+            "documentType": "page"
+          },
+          "content": {
+            "type": "doc",
+            "content": [
+              {
+                "type": "paragraph",
+                "content": [
+                  {
+                    "type": "text",
+                    "text": "By 1500 B.S., the early settlements had begun to evolve into more complex societies. The coastal cities of Thyressa, Lothiris, Karynos, and Phaedros began to take shape, each developing its own culture and economy. Thyressa, located in the foothills of the Ionicos Mountains, had a natural defensive advantage due to its high elevation and the cliffs overlooking the coast. Its early inhabitants quickly mastered the art of stone-cutting, erecting the first temples and roads that would stand for centuries."
+                  }
+                ]
+              },
+              {
+                "type": "paragraph",
+                "content": [
+                  {
+                    "type": "text",
+                    "text": "Lothiris, to the south, emerged as a bustling trade port. Located near the fertile Endrov Plains, it became a hub for trade routes connecting distant lands. Ships brought rare spices, metals, and textiles from across the seas, making Lothiris wealthy and powerful. Its leaders constructed granaries, marketplaces, and docks that turned the city into the central trading power of the region."
+                  }
+                ]
+              },
+              {
+                "type": "paragraph",
+                "content": [
+                  {
+                    "type": "text",
+                    "text": "Karynos, perched between the mountains and the sea, quickly established itself as the region’s foremost naval power. The shipyards of Karynos became renowned for their craftsmanship, and its fleet dominated the western seas, providing security for merchant vessels and controlling key trade routes. The city also developed a strong alliance with Velathra, a small kingdom to the north known for its silver mines and dense forests."
+                  }
+                ]
+              },
+              {
+                "type": "paragraph",
+                "content": [
+                  {
+                    "type": "text",
+                    "text": "Phaedros, nestled in the fertile plains to the west, thrived as the breadbasket of the region. Its vast fields produced enough food to sustain its population and supply other cities with grain, livestock, and wool. With access to both fertile land and trade routes along the Lothirian River, Phaedros grew in influence, providing the vital resources necessary for the expansion of other cities."
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ],
+      "iconColor": "#FFFFFF",
+      "iconGlyph": "calendar-lines",
+      "iconShape": "pin-icon",
+      "id": "l6sc6q8i",
+      "isHidden": false,
+      "isLocked": false,
+      "name": "The Rise of the Four Cities",
+      "parentId": "cnxejcja",
+      "pos": "T",
+      "properties": [],
+      "showPropertyBar": false,
+      "tags": []
+    },
+    {
+      "schemaVersion": 1,
+      "aliases": [],
+      "banner": {
+        "enabled": false,
+        "url": "",
+        "yPosition": 50
+      },
+      "createdBy": "clrmbc9nx7dnu0839ltt2ai40",
+      "documents": [
+        {
+          "id": "moc4rm1n",
+          "pos": "S",
+          "createdAt": "2025-09-16T05:22:54.450Z",
+          "updatedAt": "2025-09-16T05:22:54.450Z",
+          "locatorId": "document:moc4rm1n",
+          "name": "Main",
+          "type": "page",
+          "isHidden": false,
+          "isFirst": true,
+          "transforms": [],
+          "sources": [],
+          "presentation": {
+            "documentType": "page"
+          },
+          "content": {
+            "type": "doc",
+            "content": [
+              {
+                "type": "paragraph",
+                "content": [
+                  {
+                    "type": "text",
+                    "text": "As the Thyressian Empire reached the height of its power, cracks began to form in the foundation of its society. By 300 B.S., the once-strong alliances between the cities of the empire were beginning to fray, and the growing wealth of the aristocracy led to widespread corruption within the imperial administration. The gap between the rich and the poor continued to widen, and discontent among the lower classes began to spread."
+                  }
+                ]
+              },
+              {
+                "type": "paragraph",
+                "content": [
+                  {
+                    "type": "text",
+                    "text": "The first signs of decline came from within the empire itself. In 275 B.S., the Guild of Asterion, a powerful faction within Karynos, declared its independence from the empire, breaking away to form the Republic of Karynos. This rebellion marked the beginning of a series of uprisings that would eventually lead to the collapse of the empire. Lothiris, always independent, seized the opportunity to further distance itself from Thyressa, leveraging its wealth and naval power to remain a dominant force in the region."
+                  }
+                ]
+              },
+              {
+                "type": "paragraph",
+                "content": [
+                  {
+                    "type": "text",
+                    "text": "At the same time, external threats to the empire began to emerge. The coastal kingdom of Nassira, which had been brought under imperial control during the reign of Phalior III, began to challenge the empire’s authority. Nassira’s king, Baran III, refused to pay tribute to the empire, sparking a series of conflicts that drained the imperial treasury and weakened its military."
+                  }
+                ]
+              },
+              {
+                "type": "paragraph",
+                "content": [
+                  {
+                    "type": "text",
+                    "text": "Despite these challenges, the empire remained a formidable power, and its cultural and intellectual achievements continued to flourish. The Great Library of Thyressa expanded its collection, and the empire’s cities remained centers of trade and craftsmanship. However, the seeds of rebellion had been planted, and it was only a matter of time before the empire’s golden age would come to an end."
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ],
+      "iconColor": "#FFFFFF",
+      "iconGlyph": "calendar-lines",
+      "iconShape": "pin-icon",
+      "id": "ntwlp78o",
+      "isHidden": false,
+      "isLocked": false,
+      "name": "The Decline Begins (300–200 B.S.)",
+      "parentId": "cnxejcja",
+      "pos": "a",
+      "properties": [],
+      "showPropertyBar": false,
+      "tags": []
+    },
+    {
+      "schemaVersion": 1,
+      "aliases": [],
+      "banner": {
+        "enabled": false,
+        "url": "",
+        "yPosition": 50
+      },
+      "createdBy": "clrmbc9nx7dnu0839ltt2ai40",
+      "documents": [
+        {
+          "id": "o7t7d4r8",
+          "pos": "O",
+          "createdAt": "2025-09-16T05:22:11.672Z",
+          "updatedAt": "2025-09-16T05:22:11.672Z",
+          "locatorId": "document:o7t7d4r8",
+          "name": "Main",
+          "type": "page",
+          "isHidden": false,
+          "isFirst": true,
+          "transforms": [],
+          "sources": [],
+          "presentation": {
+            "documentType": "page"
+          },
+          "content": {
+            "type": "doc",
+            "content": [
+              {
+                "type": "paragraph",
+                "content": [
+                  {
+                    "type": "text",
+                    "text": "With the cities of Thyressa, Karynos, Velathra, and Phaedros under its control, the Thyressian Empire entered a golden age of prosperity and cultural advancement. During this period, Emperor Phalior III oversaw a period of unprecedented economic growth and territorial expansion. Trade routes stretched as far as the distant land of Celenir, bringing exotic goods into the empire’s markets. Lothiris, though still independent, remained a vital trade partner, and its merchant fleet became the lifeblood of the empire’s economy."
+                  }
+                ]
+              },
+              {
+                "type": "paragraph",
+                "content": [
+                  {
+                    "type": "text",
+                    "text": "The empire’s wealth was not limited to material goods. Thyressa became a center of learning, with scholars from across the known world traveling to the city to study philosophy, medicine, and mathematics. The Great Library of Thyressa, built during the reign of Empress Nerisa, housed the largest collection of scrolls and manuscripts in the known world, attracting scholars and scribes from distant lands."
+                  }
+                ]
+              },
+              {
+                "type": "paragraph",
+                "content": [
+                  {
+                    "type": "text",
+                    "text": "The empire’s borders also expanded during this period, as Phalior III led successful military campaigns to bring the islands of Vossia and the coastal kingdom of Nassira under imperial control. These regions became important sources of luxury goods, including fine wines and spices, which flowed into the empire’s cities and palaces. The wealth generated by trade fueled the construction of grand temples, public buildings, and monuments, including the Imperial Forum in Thyressa, which became the political heart of the empire."
+                  }
+                ]
+              },
+              {
+                "type": "paragraph",
+                "content": [
+                  {
+                    "type": "text",
+                    "text": "Despite its prosperity, the Thyressian Empire was not without its challenges. The growing wealth of the empire led to increasing inequality, as the aristocracy amassed vast fortunes while the lower classes struggled to make ends meet. This growing disparity would eventually sow the seeds of rebellion, as discontent simmered beneath the surface of the empire’s golden age."
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ],
+      "iconColor": "#FFFFFF",
+      "iconGlyph": "calendar-lines",
+      "iconShape": "pin-icon",
+      "id": "prxtq680",
+      "isHidden": false,
+      "isLocked": false,
+      "name": "The Golden Age of the Thyressian Empire (500–300 B.S.)",
+      "parentId": "cnxejcja",
+      "pos": "`",
+      "properties": [],
+      "showPropertyBar": false,
+      "tags": []
+    },
+    {
+      "schemaVersion": 1,
+      "aliases": [],
+      "banner": {
+        "enabled": false,
+        "url": "",
+        "yPosition": 50
+      },
+      "createdBy": "clrmbc9nx7dnu0839ltt2ai40",
+      "documents": [
+        {
+          "id": "lrrlv4gs",
+          "pos": "P",
+          "createdAt": "2025-09-16T05:41:15.967Z",
+          "updatedAt": "2025-09-16T05:41:15.967Z",
+          "locatorId": "document:lrrlv4gs",
+          "name": "Main",
+          "type": "page",
+          "isHidden": false,
+          "isFirst": true,
+          "transforms": [],
+          "sources": [],
+          "presentation": {
+            "documentType": "page"
+          },
+          "content": {
+            "type": "doc",
+            "content": [
+              {
+                "type": "paragraph",
+                "content": [
+                  {
+                    "type": "text",
+                    "text": "As the Demons and their monstrous hordes wreaked havoc across Ethalon, it became clear that the city-states could no longer rely solely on their own defenses. The roads between the cities had become too dangerous for ordinary travelers, and even the most well-armed caravans were being attacked with alarming frequency. Communication between the cities faltered, and the flow of goods and trade ground to a halt."
+                  }
+                ]
+              },
+              {
+                "type": "paragraph",
+                "content": [
+                  {
+                    "type": "text",
+                    "text": "In this time of crisis, a group of skilled hunters, former soldiers, and scholars banded together to form the Luminari. Their mission was twofold: to protect the people of Ethalon from the monstrous threats that now roamed the land and to maintain the ancient lamp posts that lined the roads between the cities. These lamps, which had been established during the height of the Thyressian Empire, were not merely sources of light—they were imbued with powerful magic that repelled the monsters. However, over the centuries, many of these lamps had fallen into disrepair, their protective magic fading."
+                  }
+                ]
+              },
+              {
+                "type": "paragraph",
+                "content": [
+                  {
+                    "type": "text",
+                    "text": "The Luminari took it upon themselves to restore the lamps and ensure that the roads between the cities remained lit. They quickly gained a reputation as fearless monster hunters, skilled in both combat and the arcane arts. Armed with weapons forged specifically to fight monsters and demons, they patrolled the roads, escorting travelers and caravans, and hunting down the creatures that had brought terror to the land."
+                  }
+                ]
+              },
+              {
+                "type": "paragraph",
+                "content": [
+                  {
+                    "type": "text",
+                    "text": "The Luminari were more than just hunters—they were protectors of civilization. They trained new recruits in the art of monster hunting, maintained strongholds along the major trade routes, and worked closely with the city-states to ensure the safety of their people. The organization quickly spread across Ethalon, with chapters in every major city. Their presence brought a renewed sense of hope to the region, as the people finally had a defense against the monsters and their demonic overlords."
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ],
+      "iconColor": "#FFFFFF",
+      "iconGlyph": "calendar-lines",
+      "iconShape": "pin-icon",
+      "id": "pzoqwu4n",
+      "isHidden": false,
+      "isLocked": false,
+      "name": "The Formation of the Luminari (1300–1350 A.S.)",
+      "parentId": "cnxejcja",
+      "pos": "}}v",
+      "properties": [],
+      "showPropertyBar": false,
+      "tags": []
+    },
+    {
+      "schemaVersion": 1,
+      "aliases": [],
+      "banner": {
+        "enabled": false,
+        "url": "",
+        "yPosition": 50
+      },
+      "createdBy": "clrmbc9nx7dnu0839ltt2ai40",
+      "documents": [
+        {
+          "id": "lcrbjeln",
+          "pos": "O",
+          "createdAt": "2025-09-16T05:26:11.171Z",
+          "updatedAt": "2025-09-16T05:26:11.171Z",
+          "locatorId": "document:lcrbjeln",
+          "name": "Main",
+          "type": "page",
+          "isHidden": false,
+          "isFirst": true,
+          "transforms": [],
+          "sources": [],
+          "presentation": {
+            "documentType": "page"
+          },
+          "content": {
+            "type": "doc",
+            "content": [
+              {
+                "type": "paragraph",
+                "content": [
+                  {
+                    "type": "text",
+                    "text": "In the aftermath of the Thyressian Empire's collapse, the Ethalon region was left fractured and leaderless. The empire’s capital, Thyressa, lay in ruins, and the once-great imperial army had been scattered. Without the central authority of the emperor, the cities of Karynos, Lothiris, Phaedros, and Velathra each declared themselves independent city-states, establishing their own forms of government."
+                  }
+                ]
+              },
+              {
+                "type": "paragraph",
+                "content": [
+                  {
+                    "type": "text",
+                    "text": "Karynos quickly emerged as a powerful maritime republic, leveraging its naval power to secure control over the western seas. The Guild of Asterion, which had led Karynos's rebellion against the empire, established a new ruling council, composed of powerful merchant families and naval commanders. The city thrived as a center of trade and commerce, its ships bringing goods from across the world into its bustling harbors."
+                  }
+                ]
+              },
+              {
+                "type": "paragraph",
+                "content": [
+                  {
+                    "type": "text",
+                    "text": "Meanwhile, Lothiris, long known for its wealth and trade networks, continued to expand its influence over the region. The Phaedrian Merchant Council, which had taken control of the city after the empire’s fall, established alliances with neighboring cities and distant lands. Lothiris’s wealth allowed it to build a formidable army, and the city became known for its mercenaries, who were hired by other city-states to fight their wars."
+                  }
+                ]
+              },
+              {
+                "type": "paragraph",
+                "content": [
+                  {
+                    "type": "text",
+                    "text": "Phaedros, with its fertile plains and rich agricultural resources, ever the breadbasket of the region, supplied grain and livestock to the other city-states. The city’s ruling council, known as the Lothirian Council of Elders, maintained a policy of neutrality, preferring to focus on internal development rather than engaging in the conflicts that plagued the region."
+                  }
+                ]
+              },
+              {
+                "type": "paragraph",
+                "content": [
+                  {
+                    "type": "text",
+                    "text": "However, peace was not universal. Velathra, a small kingdom to the north, struggled to maintain its independence in the face of growing pressure from the more powerful city-states. With its silver mines dwindling, Velathra’s economy faltered, and the kingdom became increasingly reliant on mercenaries to defend its borders. This instability would set the stage for further conflicts in the coming centuries."
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ],
+      "iconColor": "#FFFFFF",
+      "iconGlyph": "calendar-lines",
+      "iconShape": "pin-icon",
+      "id": "qsus7pez",
+      "isHidden": false,
+      "isLocked": false,
+      "name": "The Rise of the City-States (50 B.S.–100 A.S.)",
+      "parentId": "cnxejcja",
+      "pos": "g",
+      "properties": [],
+      "showPropertyBar": false,
+      "tags": []
+    },
+    {
+      "schemaVersion": 1,
+      "aliases": [],
+      "banner": {
+        "enabled": false,
+        "url": "",
+        "yPosition": 50
+      },
+      "createdBy": "clrmbc9nx7dnu0839ltt2ai40",
+      "documents": [
+        {
+          "id": "eduqzcg2",
+          "pos": "S",
+          "createdAt": "2025-09-16T05:29:53.886Z",
+          "updatedAt": "2025-09-16T05:29:53.886Z",
+          "locatorId": "document:eduqzcg2",
+          "name": "Main",
+          "type": "page",
+          "isHidden": false,
+          "isFirst": true,
+          "transforms": [],
+          "sources": [],
+          "presentation": {
+            "documentType": "page"
+          },
+          "content": {
+            "type": "doc",
+            "content": [
+              {
+                "type": "paragraph",
+                "content": [
+                  {
+                    "type": "text",
+                    "text": "As the cities of Ethalon rebuilt their economies, the role of merchants and trade became increasingly important. By 500 A.S., the Merchant Guilds of Karynos and Lothiris had become the dominant political forces in their respective cities. These guilds, composed of wealthy merchant families and shipbuilders, controlled the flow of goods in and out of the cities and held immense economic and political power."
+                  }
+                ]
+              },
+              {
+                "type": "paragraph",
+                "content": [
+                  {
+                    "type": "text",
+                    "text": "In Lothiris, the Lothrian Merchant Council became the de facto ruling body, eclipsing the power of the city’s traditional aristocracy. The Council regulated trade, established tariffs, and negotiated trade agreements with distant lands. As Lothiris’ wealth grew, so did its influence over the region, and the city began to expand its trade networks even further, reaching as far as the Celenir Isles and the distant kingdoms of the south."
+                  }
+                ]
+              },
+              {
+                "type": "paragraph",
+                "content": [
+                  {
+                    "type": "text",
+                    "text": "Karynos, with its powerful navy, became the protector of the region’s trade routes. The Guild of Asterion, which had led Karynos’s rebellion against the empire centuries earlier, continued to wield significant influence. The guild’s shipbuilders and naval commanders ensured that Karynos remained the dominant maritime power in the region, safeguarding the merchant ships that sailed between the cities of Ethalon and distant lands."
+                  }
+                ]
+              },
+              {
+                "type": "paragraph",
+                "content": [
+                  {
+                    "type": "text",
+                    "text": "This period also saw the rise of the Phaedrion Agricultural Guilds, which controlled the production and distribution of food throughout the region. Phaedros, with its vast farmlands, supplied grain, livestock, and wool to the other cities, and the guilds played a crucial role in ensuring that the region’s food supply remained stable."
+                  }
+                ]
+              },
+              {
+                "type": "paragraph",
+                "content": [
+                  {
+                    "type": "text",
+                    "text": "Despite the growing power of the merchant guilds, tensions between the city-states persisted. The wealth generated by trade had made the cities prosperous, but it also fueled rivalries, as each city sought to dominate the region’s economy. This growing competition would soon lead to another period of conflict."
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ],
+      "iconColor": "#FFFFFF",
+      "iconGlyph": "calendar-lines",
+      "iconShape": "pin-icon",
+      "id": "r8b3351p",
+      "isHidden": false,
+      "isLocked": false,
+      "name": "The Rise of the Merchant Guilds (500–600 A.S.)",
+      "parentId": "cnxejcja",
+      "pos": "o",
+      "properties": [],
+      "showPropertyBar": false,
+      "tags": []
+    },
+    {
+      "schemaVersion": 1,
+      "aliases": [],
+      "banner": {
+        "enabled": false,
+        "url": "",
+        "yPosition": 50
+      },
+      "createdBy": "clrmbc9nx7dnu0839ltt2ai40",
+      "documents": [
+        {
+          "id": "sfn7urat",
+          "pos": "Q",
+          "createdAt": "2025-09-16T05:29:19.730Z",
+          "updatedAt": "2025-09-16T05:29:19.730Z",
+          "locatorId": "document:sfn7urat",
+          "name": "Main",
+          "type": "page",
+          "isHidden": false,
+          "isFirst": true,
+          "transforms": [],
+          "sources": [],
+          "presentation": {
+            "documentType": "page"
+          },
+          "content": {
+            "type": "doc",
+            "content": [
+              {
+                "type": "paragraph",
+                "content": [
+                  {
+                    "type": "text",
+                    "text": "After nearly two centuries of conflict, the cities of Ethalon entered a period of reconstruction and recovery. The Wars of Secession had left much of the region devastated, with cities and infrastructure in desperate need of repair. The ruling councils of Karynos, Lothiris, and Phaedros recognized the need for peace and cooperation, and they worked together to rebuild their shattered economies and restore order to the region."
+                  }
+                ]
+              },
+              {
+                "type": "paragraph",
+                "content": [
+                  {
+                    "type": "text",
+                    "text": "During this period, the cities began to invest heavily in public works projects. Roads, bridges, and aqueducts were rebuilt, and new markets and ports were established to facilitate trade. The cities also began to invest in education and culture, with new academies and libraries being founded in Thyressa and Lothiris. Scholars from across the known world were invited to study in these institutions, and the region became a center of learning once again."
+                  }
+                ]
+              },
+              {
+                "type": "paragraph",
+                "content": [
+                  {
+                    "type": "text",
+                    "text": "The League of Free Cities was reformed during this period, with a renewed focus on trade and diplomacy rather than military conquest. The League also established a system of mutual defense, with each city contributing ships, soldiers, and resources to protect the region from external threats. This system allowed the cities to maintain their independence while ensuring their mutual security."
+                  }
+                ]
+              },
+              {
+                "type": "paragraph",
+                "content": [
+                  {
+                    "type": "text",
+                    "text": "However, the peace was fragile. The memory of the empire’s fall and the wars that followed remained fresh in the minds of the people, and old rivalries still simmered beneath the surface. Though the cities had entered a period of recovery, it was clear that the region’s future was far from certain."
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ],
+      "iconColor": "#FFFFFF",
+      "iconGlyph": "calendar-lines",
+      "iconShape": "pin-icon",
+      "id": "rll7g7in",
+      "isHidden": false,
+      "isLocked": false,
+      "name": "The Age of Reconstruction (300–500 A.S.)",
+      "parentId": "cnxejcja",
+      "pos": "n",
+      "properties": [],
+      "showPropertyBar": false,
+      "tags": []
+    },
+    {
+      "schemaVersion": 1,
+      "aliases": [],
+      "banner": {
+        "enabled": false,
+        "url": "",
+        "yPosition": 50
+      },
+      "createdBy": "clrmbc9nx7dnu0839ltt2ai40",
+      "documents": [
+        {
+          "id": "sat2w2ca",
+          "pos": "Q",
+          "createdAt": "2025-09-16T05:39:47.585Z",
+          "updatedAt": "2025-09-16T05:39:47.585Z",
+          "locatorId": "document:sat2w2ca",
+          "name": "Main",
+          "type": "page",
+          "isHidden": false,
+          "isFirst": true,
+          "transforms": [],
+          "sources": [],
+          "presentation": {
+            "documentType": "page"
+          },
+          "content": {
+            "type": "doc",
+            "content": [
+              {
+                "type": "paragraph",
+                "content": [
+                  {
+                    "type": "text",
+                    "text": "By 1150 A.S., the city-states of Ethalon had begun to emerge from the shadow of the War of the Two Princes. The region, once devastated by war and plague, was now entering a new era of recovery and renewal. The city-states, though weakened, had learned the importance of cooperation, and tentative steps were being taken to rebuild the Council of the Four Cities."
+                  }
+                ]
+              },
+              {
+                "type": "paragraph",
+                "content": [
+                  {
+                    "type": "text",
+                    "text": "Thyressa, though still a shadow of its former self, was slowly being rebuilt. The Great Temple of Aelion was restored once again, and the city’s libraries were reopened, attracting scholars from across the region. Karynos, having regained control of its navy, reestablished itself as the dominant maritime power in the region, securing trade routes and expanding its influence over the western seas."
+                  }
+                ]
+              },
+              {
+                "type": "paragraph",
+                "content": [
+                  {
+                    "type": "text",
+                    "text": "In Lothiris, the Senate worked to restore the city’s position as the region’s leading economic power. New trade agreements were established with distant lands, and the city’s markets once again bustled with activity. Phaedros, as ever, remained the region’s breadbasket, supplying the other cities with the food and resources needed to sustain their populations."
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ],
+      "iconColor": "#FFFFFF",
+      "iconGlyph": "calendar-lines",
+      "iconShape": "pin-icon",
+      "id": "rvk79xx0",
+      "isHidden": false,
+      "isLocked": false,
+      "name": "A New Era Dawns (1150–1200 A.S.)",
+      "parentId": "cnxejcja",
+      "pos": "}|",
+      "properties": [],
+      "showPropertyBar": false,
+      "tags": []
+    },
+    {
+      "schemaVersion": 1,
+      "aliases": [],
+      "banner": {
+        "enabled": false,
+        "url": "",
+        "yPosition": 50
+      },
+      "createdBy": "clrmbc9nx7dnu0839ltt2ai40",
+      "documents": [
+        {
+          "id": "iq5h6mjt",
+          "pos": "R",
+          "createdAt": "2025-09-16T05:21:10.778Z",
+          "updatedAt": "2025-09-16T05:21:10.778Z",
+          "locatorId": "document:iq5h6mjt",
+          "name": "Main",
+          "type": "page",
+          "isHidden": false,
+          "isFirst": true,
+          "transforms": [],
+          "sources": [],
+          "presentation": {
+            "documentType": "page"
+          },
+          "content": {
+            "type": "doc",
+            "content": [
+              {
+                "type": "paragraph",
+                "content": [
+                  {
+                    "type": "text",
+                    "text": "The early alliances between cities gave way to a new era of consolidation. By 800 B.S., Thyressa, under the rule of Emperor Thyrion I, had established itself as the dominant military power in the region. Through a combination of military conquest and diplomacy, Thyrion united Karynos, Phaedros, and Velathra under his banner, forming the first Thyressian Empire. The Phaedrians, however, remained independent, and a fierce rivalry between Lothiris and Thyressa began to define this era."
+                  }
+                ]
+              },
+              {
+                "type": "paragraph",
+                "content": [
+                  {
+                    "type": "text",
+                    "text": "Under Thyrion’s rule, the empire flourished. Roads were built to connect the distant corners of the empire, and new aqueducts brought fresh water to the cities. Thyressa became the capital of this vast empire, and it was during this time that the Great Temple of Aelion, dedicated to the city’s patron god, was constructed. The temple became the spiritual center of the empire, drawing pilgrims from across the land."
+                  }
+                ]
+              },
+              {
+                "type": "paragraph",
+                "content": [
+                  {
+                    "type": "text",
+                    "text": "Thyrion’s empire was not built solely on conquest, however. He understood the importance of trade and diplomacy, and he worked to integrate the cultures of the conquered cities into the empire. Velathra became a center for silver mining, and its wealth flowed into the imperial treasury. Phaedros, with its fertile plains, provided the empire with the food it needed to sustain its growing population. Karynos continued to dominate the seas, and its navy became the backbone of the empire’s defense."
+                  }
+                ]
+              },
+              {
+                "type": "paragraph",
+                "content": [
+                  {
+                    "type": "text",
+                    "text": "Though Lothiris remained outside the empire’s reach, it continued to thrive as an independent city-state, leveraging its position as the region’s central trade hub. The rivalry between Lothiris and Thyressa would remain a constant source of tension for centuries to come."
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ],
+      "iconColor": "#FFFFFF",
+      "iconGlyph": "calendar-lines",
+      "iconShape": "pin-icon",
+      "id": "sbhncb82",
+      "isHidden": false,
+      "isLocked": false,
+      "name": "The Formation of the First Empire (800–500 B.S.)",
+      "parentId": "cnxejcja",
+      "pos": "\\",
+      "properties": [],
+      "showPropertyBar": false,
+      "tags": []
+    },
+    {
+      "schemaVersion": 1,
+      "aliases": [],
+      "banner": {
+        "enabled": false,
+        "url": "",
+        "yPosition": 50
+      },
+      "createdBy": "clrmbc9nx7dnu0839ltt2ai40",
+      "documents": [
+        {
+          "id": "hqmm30v3",
+          "pos": "S",
+          "createdAt": "2025-09-16T05:23:36.056Z",
+          "updatedAt": "2025-09-16T05:23:36.056Z",
+          "locatorId": "document:hqmm30v3",
+          "name": "Main",
+          "type": "page",
+          "isHidden": false,
+          "isFirst": true,
+          "transforms": [],
+          "sources": [],
+          "presentation": {
+            "documentType": "page"
+          },
+          "content": {
+            "type": "doc",
+            "content": [
+              {
+                "type": "paragraph",
+                "content": [
+                  {
+                    "type": "text",
+                    "text": "The fall of the Thyressian Empire was not a single event but a gradual decline that took place over several centuries. By 200 B.S., the empire had been weakened by internal strife and external threats. The once-strong alliances between the cities had crumbled, and the empire’s borders were slowly shrinking as regions like Karynos and Nassira asserted their independence."
+                  }
+                ]
+              },
+              {
+                "type": "paragraph",
+                "content": [
+                  {
+                    "type": "text",
+                    "text": "The final blow to the empire came in 100 B.S., during the reign of Emperor Leonidas V. A series of military defeats, coupled with uprisings in Velathra and Thaloria, further weakened the empire’s grip on the region. In 50 B.S., the empire’s capital, Thyressa, was sacked by a coalition of rebel forces, marking the official end of the Thyressian Empire."
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ],
+      "iconColor": "#FFFFFF",
+      "iconGlyph": "calendar-lines",
+      "iconShape": "pin-icon",
+      "id": "sls50thc",
+      "isHidden": false,
+      "isLocked": false,
+      "name": "The Fall of the Thyressian Empire (200–50 B.S.)",
+      "parentId": "cnxejcja",
+      "pos": "b",
+      "properties": [],
+      "showPropertyBar": false,
+      "tags": []
+    },
+    {
+      "schemaVersion": 1,
+      "aliases": [],
+      "banner": {
+        "enabled": false,
+        "url": "",
+        "yPosition": 50
+      },
+      "createdBy": "clrmbc9nx7dnu0839ltt2ai40",
+      "documents": [
+        {
+          "id": "f4yzdi6l",
+          "pos": "Q",
+          "createdAt": "2025-09-16T05:36:52.538Z",
+          "updatedAt": "2025-09-16T05:36:52.538Z",
+          "locatorId": "document:f4yzdi6l",
+          "name": "Main",
+          "type": "page",
+          "isHidden": false,
+          "isFirst": true,
+          "transforms": [],
+          "sources": [],
+          "presentation": {
+            "documentType": "page"
+          },
+          "content": {
+            "type": "doc",
+            "content": [
+              {
+                "type": "paragraph",
+                "content": [
+                  {
+                    "type": "text",
+                    "text": "The stability that Ethalon had enjoyed for more than a century came to a sudden and violent end in 850 A.S., when the Great Plague swept through the region. The plague, which originated in the distant lands of Celenir, arrived in Ethalon via trade ships, spreading rapidly through the port cities of Karynos, Lothiris, and Thyressa. Within months, thousands were dead, and entire neighborhoods were abandoned as the population fled the cities in search of safety."
+                  }
+                ]
+              },
+              {
+                "type": "paragraph",
+                "content": [
+                  {
+                    "type": "text",
+                    "text": "The effects of the plague were devastating. In Karynos, the naval fleet was decimated, leaving the city vulnerable to attack. In Lothiris, the Senate struggled to maintain order as riots broke out in the streets. The Phaedrion Council of Elders closed the city’s gates, refusing to allow outsiders to enter for fear of spreading the disease. This isolationist policy allowed Phaedros to weather the plague relatively unscathed, but it also led to widespread resentment from neighboring cities that had been left to fend for themselves."
+                  }
+                ]
+              },
+              {
+                "type": "paragraph",
+                "content": [
+                  {
+                    "type": "text",
+                    "text": "The Velathran Kingdom, already weakened by centuries of conflict, was hit particularly hard by the plague. The kingdom’s population was nearly halved, and its silver mines were abandoned as miners succumbed to the disease. The once-prosperous kingdom became a ghost of its former self, and its king, Eremon II, died without an heir, plunging the kingdom into chaos."
+                  }
+                ]
+              },
+              {
+                "type": "paragraph",
+                "content": [
+                  {
+                    "type": "text",
+                    "text": "By the time the plague had run its course in 900 A.S., Ethalon was a shadow of its former self. The population had been drastically reduced, and many of the cities were on the brink of collapse. The plague had not only claimed lives but had also shattered the region’s economy and infrastructure. The survivors were left to rebuild from the ashes of their once-great cities."
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ],
+      "iconColor": "#FFFFFF",
+      "iconGlyph": "calendar-lines",
+      "iconShape": "pin-icon",
+      "id": "u64o9w9o",
+      "isHidden": false,
+      "isLocked": false,
+      "name": "The Great Plague (850–900 A.S.)",
+      "parentId": "cnxejcja",
+      "pos": "z",
+      "properties": [],
+      "showPropertyBar": false,
+      "tags": []
+    },
+    {
+      "schemaVersion": 1,
+      "aliases": [],
+      "banner": {
+        "enabled": false,
+        "url": "",
+        "yPosition": 50
+      },
+      "createdBy": "clrmbc9nx7dnu0839ltt2ai40",
+      "documents": [
+        {
+          "id": "gps6cjhz",
+          "pos": "R",
+          "createdAt": "2025-09-16T05:47:28.086Z",
+          "updatedAt": "2025-09-16T05:47:28.086Z",
+          "locatorId": "document:gps6cjhz",
+          "name": "Main",
+          "type": "page",
+          "isHidden": false,
+          "isFirst": true,
+          "transforms": [],
+          "sources": [],
+          "presentation": {
+            "documentType": "page"
+          },
+          "content": {
+            "type": "doc",
+            "content": [
+              {
+                "type": "paragraph",
+                "content": [
+                  {
+                    "type": "text",
+                    "text": "In the aftermath of the War of the Two Princes, the region of Ethalon was left devastated. The once-prosperous city of Thyressa lay in ruins, its population decimated by years of conflict. The other city-states, though less affected by the war, had also suffered from the disruption of trade and the loss of lives. The Golden Alliance was effectively dissolved, and the region entered a period of instability and uncertainty."
+                  }
+                ]
+              },
+              {
+                "type": "paragraph",
+                "content": [
+                  {
+                    "type": "text",
+                    "text": "In Karynos, the Naval Council struggled to maintain order as the city’s economy faltered. The city’s shipyards, once the envy of the region, were now idle, and many of the city’s wealthiest families had fled to safer lands. Lothiris, though less affected by the war, faced its own challenges as it tried to rebuild its trade networks and restore its influence over the region."
+                  }
+                ]
+              },
+              {
+                "type": "paragraph",
+                "content": [
+                  {
+                    "type": "text",
+                    "text": "Amidst the chaos, new powers began to rise. In the south, the kingdom of Nassira began to assert itself once again, taking advantage of the weakened state of the city-states to expand its influence. Velathra, long considered a backwater, saw a resurgence in its silver mines, providing the kingdom with the wealth needed to rebuild its economy."
+                  }
+                ]
+              },
+              {
+                "type": "paragraph",
+                "content": [
+                  {
+                    "type": "text",
+                    "text": "Despite these challenges, the people of Ethalon remained resilient. Slowly, the cities began to rebuild, and by 1150 A.S., there were signs that the region was beginning to recover. However, the wounds of the War of the Two Princes would not heal easily, and the region’s future remained uncertain."
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ],
+      "iconColor": "#FFFFFF",
+      "iconGlyph": "calendar-lines",
+      "iconShape": "pin-icon",
+      "id": "udad72hc",
+      "isHidden": false,
+      "isLocked": false,
+      "name": "The Aftermath of War (1120–1150 A.S.)",
+      "parentId": "cnxejcja",
+      "pos": "}}}",
+      "properties": [],
+      "showPropertyBar": false,
+      "tags": []
+    },
+    {
+      "schemaVersion": 1,
+      "aliases": [],
+      "banner": {
+        "enabled": false,
+        "url": "",
+        "yPosition": 50
+      },
+      "createdBy": "clrmbc9nx7dnu0839ltt2ai40",
+      "documents": [
+        {
+          "id": "m73ixjvn",
+          "pos": "P",
+          "createdAt": "2025-09-16T05:47:44.455Z",
+          "updatedAt": "2025-09-16T05:47:44.455Z",
+          "locatorId": "document:m73ixjvn",
+          "name": "Main",
+          "type": "page",
+          "isHidden": false,
+          "isFirst": true,
+          "transforms": [],
+          "sources": [],
+          "presentation": {
+            "documentType": "page"
+          },
+          "content": {
+            "type": "doc",
+            "content": [
+              {
+                "type": "paragraph",
+                "content": [
+                  {
+                    "type": "text",
+                    "text": "By the year 1200 A.S., the people of Ethalon were enjoying a newfound sense of stability and prosperity. The city-states of Thyressa, Karynos, Phaedros, and Lothiris had rebuilt much of what had been lost in previous centuries, and trade once again flowed freely across the region. However, this peace was short-lived. A series of strange and terrifying events began to unfold along the roads and in the wildernesses surrounding the cities."
+                  }
+                ]
+              },
+              {
+                "type": "paragraph",
+                "content": [
+                  {
+                    "type": "text",
+                    "text": "Reports began to spread of monstrous creatures emerging from the forests, mountains, and coastal cliffs. These beings, known simply as monsters, were driven by an insatiable bloodlust. They attacked travelers, caravans, and isolated villages without warning, slaughtering everyone in their path. Unlike the wild animals or bandits the cities were used to dealing with, these creatures seemed to crave violence for its own sake. Even after killing their victims, they would continue to mutilate the bodies, as if seeking to satisfy a never-ending hunger."
+                  }
+                ]
+              },
+              {
+                "type": "paragraph",
+                "content": [
+                  {
+                    "type": "text",
+                    "text": "At first, these reports were dismissed as exaggerated tales of banditry or rogue animals. But as the attacks grew more frequent and spread closer to the cities, the ruling councils of Ethalon could no longer ignore the threat. Hunters, mercenaries, and city guards were sent out to investigate, but few returned. Those who did spoke of creatures with glowing eyes, unnaturally fast movements, and a thirst for human blood that could never be quenched."
+                  }
+                ]
+              },
+              {
+                "type": "paragraph",
+                "content": [
+                  {
+                    "type": "text",
+                    "text": "As the cities struggled to defend themselves against these new threats, a darker, more intelligent force began to emerge from the shadows—the Demons. Unlike the mindless monsters that terrorized the countryside, the Demons were cunning and intelligent. They could speak in the tongues of men and use their intelligence to trick, deceive, and lure people into deadly traps. These Demons were warlords in their own right, commanding hordes of monsters and using them to launch coordinated attacks on the cities."
+                  }
+                ]
+              },
+              {
+                "type": "paragraph",
+                "content": [
+                  {
+                    "type": "text",
+                    "text": "The people of Ethalon soon realized that they were not facing mere beasts but a new, terrifying enemy with an insatiable thirst for bloodshed."
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ],
+      "iconColor": "#FFFFFF",
+      "iconGlyph": "calendar-lines",
+      "iconShape": "pin-icon",
+      "id": "ugs4wyf7",
+      "isHidden": false,
+      "isLocked": false,
+      "name": "The Darkening of Ethalon (1200–1250 A.S.)",
+      "parentId": "cnxejcja",
+      "pos": "}}}t",
+      "properties": [],
+      "showPropertyBar": false,
+      "tags": []
+    },
+    {
+      "schemaVersion": 1,
+      "aliases": [],
+      "banner": {
+        "enabled": false,
+        "url": "",
+        "yPosition": 50
+      },
+      "createdBy": "clrmbc9nx7dnu0839ltt2ai40",
+      "documents": [
+        {
+          "id": "aam3x3p1",
+          "pos": "R",
+          "createdAt": "2025-09-16T05:08:52.340Z",
+          "updatedAt": "2025-09-16T05:08:52.340Z",
+          "locatorId": "document:aam3x3p1",
+          "name": "Main",
+          "type": "page",
+          "isHidden": false,
+          "isFirst": true,
+          "transforms": [],
+          "sources": [],
+          "presentation": {
+            "documentType": "page"
+          },
+          "content": {
+            "type": "doc",
+            "content": [
+              {
+                "type": "paragraph",
+                "content": [
+                  {
+                    "type": "text",
+                    "text": "Before the great cities of Ethalon rose, the land was untamed, ruled by natural forces and populated by nomadic tribes. These early peoples lived off the land, hunting and gathering along the coasts of Endrov and Celenir. They roamed the forests of the Ardelos Mountain Chain, moving between the hills and valleys with the changing seasons. The Ionicos Mountains stood as a barrier between these early tribes and the unknown lands to the east, while the fertile plains provided bountiful resources."
+                  }
+                ]
+              },
+              {
+                "type": "paragraph",
+                "content": [
+                  {
+                    "type": "text",
+                    "text": "By 2000 B.S., the region saw the first hints of permanent settlements. These early inhabitants began to domesticate animals, discovering the benefits of farming and cultivation. As agriculture advanced, people settled near rivers and on fertile plains, where they could grow crops and support larger populations. These villages formed the foundation of future cities like Thyressa, Karynos, and Phaedros."
+                  }
+                ]
+              },
+              {
+                "type": "paragraph",
+                "content": [
+                  {
+                    "type": "text",
+                    "text": "The early tribes formed alliances and slowly developed a sense of cooperation. With this came early forms of trade and craftsmanship. These settlements grew into small trading hubs, exchanging tools, food, and raw materials. The Endrov Plains became central to this developing trade, offering fertile ground for agriculture, while the mountainous regions provided wood, stone, and metals for crafting tools. However, even at this early stage, rivalries and conflict over resources began to stir, as larger and more powerful tribes began to dominate the smaller, less established ones."
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ],
+      "iconColor": "#FFFFFF",
+      "iconGlyph": "calendar-lines",
+      "iconShape": "pin-icon",
+      "id": "wfu79qgc",
+      "isHidden": false,
+      "isLocked": false,
+      "name": "The Dawn of Civilization",
+      "parentId": "cnxejcja",
+      "pos": "Q",
+      "properties": [],
+      "showPropertyBar": false,
+      "tags": []
+    },
+    {
+      "schemaVersion": 1,
+      "aliases": [],
+      "banner": {
+        "enabled": false,
+        "url": "",
+        "yPosition": 50
+      },
+      "createdBy": "clrmbc9nx7dnu0839ltt2ai40",
+      "documents": [
+        {
+          "id": "zx4a08yy",
+          "pos": "R",
+          "createdAt": "2025-09-16T05:33:47.526Z",
+          "updatedAt": "2025-09-16T05:33:47.526Z",
+          "locatorId": "document:zx4a08yy",
+          "name": "Main",
+          "type": "page",
+          "isHidden": false,
+          "isFirst": true,
+          "transforms": [],
+          "sources": [],
+          "presentation": {
+            "documentType": "page"
+          },
+          "content": {
+            "type": "doc",
+            "content": [
+              {
+                "type": "paragraph",
+                "content": [
+                  {
+                    "type": "text",
+                    "text": "The Merchant Wars had left the region weary of constant conflict. By 700 A.S., the people of Ethalon began to demand stronger, more stable governments. The once-powerful merchant guilds, weakened by years of warfare, began to lose influence as the cities turned to more centralized forms of governance. In Karynos, the Guild of Asterion was replaced by a ruling council of naval commanders and military officials. The Karynosian Naval Council took control of the city’s government, focusing on rebuilding the city’s infrastructure and restoring its dominance over the seas."
+                  }
+                ]
+              },
+              {
+                "type": "paragraph",
+                "content": [
+                  {
+                    "type": "text",
+                    "text": "In Lothiris, the Lothrian Merchant Council was dissolved, and a new Senate was established to govern the city. The Lothrian Senate was composed of representatives from the city’s wealthy families, as well as elected officials from the middle class. The Senate prioritized rebuilding the city’s economy and restoring its trade networks, but it also worked to create a more equitable society, implementing reforms aimed at reducing the power of the aristocracy and increasing opportunities for the lower classes."
+                  }
+                ]
+              },
+              {
+                "type": "paragraph",
+                "content": [
+                  {
+                    "type": "text",
+                    "text": "Phaedros, with its agricultural wealth, remained relatively stable during this period. The Phaedrion Council of Elders continued to govern the city, but they gradually shifted their focus from maintaining neutrality to expanding the city’s influence over the surrounding territories. Phaedros began to annex smaller villages and towns, extending its control over the fertile plains and securing its position as the region’s primary food supplier."
+                  }
+                ]
+              },
+              {
+                "type": "paragraph",
+                "content": [
+                  {
+                    "type": "text",
+                    "text": "The rise of centralized governments brought a new sense of stability to Ethalon, but it also marked the beginning of a more rigid social hierarchy. The merchant guilds, once the driving force behind the region’s economy, were now largely subservient to the ruling councils and senates. This shift in power would have profound consequences for the region in the centuries to come."
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ],
+      "iconColor": "#FFFFFF",
+      "iconGlyph": "calendar-lines",
+      "iconShape": "pin-icon",
+      "id": "yv34356i",
+      "isHidden": false,
+      "isLocked": false,
+      "name": "The Age of Centralization (700–850 A.S.)",
+      "parentId": "cnxejcja",
+      "pos": "v",
+      "properties": [],
+      "showPropertyBar": false,
+      "tags": []
+    }
+  ],
+  "calendars": [
+    {
+      "id": "r2kdecwe",
+      "name": "Lume Calme",
+      "hasZeroYear": false,
+      "maxMinutes": 4206539520,
+      "months": [
+        {
+          "id": "jan",
+          "name": "Minë",
+          "isIntercalary": false,
+          "length": 30,
+          "interval": 1,
+          "offset": 0
+        },
+        {
+          "id": "feb",
+          "name": "Atta",
+          "isIntercalary": false,
+          "length": 30,
+          "interval": 1,
+          "offset": 0
+        },
+        {
+          "id": "mar",
+          "name": "Neldë",
+          "isIntercalary": false,
+          "length": 30,
+          "interval": 1,
+          "offset": 0
+        },
+        {
+          "id": "apr",
+          "name": "Canta",
+          "isIntercalary": false,
+          "length": 30,
+          "interval": 1,
+          "offset": 0
+        },
+        {
+          "id": "may",
+          "name": "Lempë",
+          "isIntercalary": false,
+          "length": 30,
+          "interval": 1,
+          "offset": 0
+        },
+        {
+          "id": "jun",
+          "name": "Enquë",
+          "isIntercalary": false,
+          "length": 30,
+          "interval": 1,
+          "offset": 0
+        },
+        {
+          "id": "jul",
+          "name": "Otso",
+          "isIntercalary": false,
+          "length": 30,
+          "interval": 1,
+          "offset": 0
+        },
+        {
+          "id": "aug",
+          "name": "Tolto",
+          "isIntercalary": false,
+          "length": 30,
+          "interval": 1,
+          "offset": 0
+        },
+        {
+          "id": "sep",
+          "name": "Nertë",
+          "isIntercalary": false,
+          "length": 30,
+          "interval": 1,
+          "offset": 0
+        },
+        {
+          "id": "oct",
+          "name": "Quain",
+          "isIntercalary": false,
+          "length": 30,
+          "interval": 1,
+          "offset": 0
+        },
+        {
+          "id": "nov",
+          "name": "Minquë",
+          "isIntercalary": false,
+          "length": 30,
+          "interval": 1,
+          "offset": 0
+        },
+        {
+          "id": "dec",
+          "name": "Yunque",
+          "isIntercalary": false,
+          "length": 30,
+          "interval": 1,
+          "offset": 0
+        },
+        {
+          "id": "56ed331f-c495-4c04-9a2f-9c326565a3f3",
+          "name": "Quainel",
+          "isIntercalary": false,
+          "length": 30,
+          "interval": 1,
+          "offset": 0
+        }
+      ],
+      "leapDays": [],
+      "weekdays": [
+        {
+          "id": "sun",
+          "name": "Minë"
+        },
+        {
+          "id": "mon",
+          "name": "Atta"
+        },
+        {
+          "id": "tue",
+          "name": "Neldë"
+        },
+        {
+          "id": "wed",
+          "name": "Canta"
+        },
+        {
+          "id": "thu",
+          "name": "Lempë"
+        },
+        {
+          "id": "fri",
+          "name": "Enquë"
+        },
+        {
+          "id": "sat",
+          "name": "Otso"
+        }
+      ],
+      "epochWeekday": 5,
+      "weekResetsEachMonth": false,
+      "hoursInDay": 24,
+      "minutesInHour": 60,
+      "negativeEra": {
+        "id": "bc",
+        "name": "Before Skism",
+        "abbr": "B.S",
+        "hideAbbr": false,
+        "startsAt": -1684800000,
+        "resetMode": "none"
+      },
+      "positiveEras": [
+        {
+          "id": "pnkhp843",
+          "name": "After Skism",
+          "abbr": "A.S",
+          "hideAbbr": false,
+          "startsAt": 0,
+          "resetMode": "none"
+        }
+      ],
+      "moons": [
+        {
+          "id": "d0b5f7d4-20ec-4e84-98fb-4a5433c18711",
+          "name": "Ilmen",
+          "phase": 10080,
+          "shift": 15238,
+          "color": "#5EEAD4"
+        },
+        {
+          "id": "5515c5c7-d150-472e-b673-ced45e3e69eb",
+          "name": "Valinor",
+          "phase": 40320,
+          "shift": 15238,
+          "color": "#7F1D1D"
+        }
+      ],
+      "format": {
+        "id": "american-mdy",
+        "year": "YYYY",
+        "month": "MM/YYYY",
+        "day": "MM/DD/YYYY",
+        "time": "MM/DD/YYYY HH:mm"
+      },
+      "halfClock": true
+    }
+  ],
+  "resourceCount": 26,
+  "hash": "1dedf987598c061e69a6c208583a9fab48c7a60137d71629ddfe52a4272b079b"
+}
